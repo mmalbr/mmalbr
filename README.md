@@ -3,10 +3,7 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=088A08&size=35&center=true&vCenter=true&width=1000&lines=Olá,+meu+nome+é+Marcos;Dev.+e+criador+de+conteúdo+de+programação+e+TI!;Tenho+52+anos+de+idade...;...e+cerca+de+28+anos+na+área+de+TI;+Graduado+em+DBA+e+Docente+Pedagogo;Seja+bem+vindo!+:%29)](https://git.io/typing-svg)
 
-##
-
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=mmalbr&theme=github-compact&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-    
+   
 
   ##
  
